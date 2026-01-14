@@ -1,2 +1,5 @@
 ros2/src/ManusSDK/lib/libManusSDK_Integrated.so
 ros2/src/ManusSDK/lib/libManusSDK.so
+ros2/install/
+ros2/log/
+ros2/build/
